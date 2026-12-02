@@ -2,13 +2,13 @@
 
 ## APK 다운로드
 
-**[UI/UX 생성기 v0.2.0 프리뷰 APK 바로 다운로드](https://github.com/ChJNL/My_Browser/releases/download/v0.2.0-preview/UIUX-Generator-v0.2.0-preview.apk)** · [릴리스 상세 정보](https://github.com/ChJNL/My_Browser/releases/tag/v0.2.0-preview)
+**[UI/UX 생성기 v0.3.0 프리뷰 APK 바로 다운로드](https://github.com/ChJNL/My_Browser/releases/download/v0.3.0-preview/UIUX-Generator-v0.3.0-preview.apk)** · [릴리스 상세 정보](https://github.com/ChJNL/My_Browser/releases/tag/v0.3.0-preview)
 
-앱 이름은 `개발용 UI/UX 생성기`입니다. **기존 MyBrowser v0.1.0 프리뷰와 패키지명 및 서명이 같아, 설치하면 기존 앱을 업데이트하여 덮어쓸 수 있습니다.** 기기 설치 및 동작은 아직 검증되지 않았습니다.
+앱 이름은 `개발용 UI/UX 생성기`입니다. **기존 v0.1.0 및 v0.2.0 프리뷰와 패키지명 및 서명이 같아, 설치하면 기존 앱을 업데이트하여 덮어쓸 수 있습니다.** 기기 설치 및 동작은 아직 검증되지 않았습니다.
 
 - Android 8.0(API 26) 이상, ARM64·ARMv7·x86_64
-- SHA-256: `6a9f994c3da2ac450ce5c0a81c654f4943f085cc55f42c9dd5af220290aeae7c`
-- [이전 MyBrowser v0.1.0 프리뷰](https://github.com/ChJNL/My_Browser/releases/tag/v0.1.0-preview)
+- SHA-256: `a40ccd8721489f166cceecaf0929192deb6c27881c2e271017f7aa31b8b62ee7`
+- 이전 버전: [v0.2.0 프리뷰](https://github.com/ChJNL/My_Browser/releases/tag/v0.2.0-preview) · [v0.1.0 프리뷰](https://github.com/ChJNL/My_Browser/releases/tag/v0.1.0-preview)
 
 ### GeckoView 기반 독립형 Android 웹 브라우저
 
